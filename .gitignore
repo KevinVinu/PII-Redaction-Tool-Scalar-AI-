@@ -1,0 +1,36 @@
+# Environment & Secrets
+.env
+*.env.local
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Data & Database (Strictly avoid committing original sensitive prospectus or raw db)
+data/
+data/chroma_db/
+chroma_db/
+outputs/*.docx
+!outputs/.gitkeep
+reports/*.json
+!reports/.gitkeep
+
+# Original sensitive documents - NEVER commit
+Red Herring Prospectus.docx
+test_*.docx
+
+# Logs
+*.log
+.system_generated/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
